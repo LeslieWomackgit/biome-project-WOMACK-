@@ -80,6 +80,9 @@ Energy enters the tropical rainforest ecosystem as solar radiation captured by p
 * **Which organisms and processes are affected:** Removing the continuous forest canopy exposes the shaded understory to drying winds and higher temperatures, decimating moisture-dependent epiphytes (such as bromeliads), arboreal specialists (such as three-toed sloths and harpy eagles), and area-sensitive apex predators (jaguars). Crucially, forest loss disrupts **evapotranspiration-driven rainfall recycling**, reducing regional precipitation and increasing wildfire vulnerability.
 * **Scientific evidence:** Satellite monitoring and ecological modeling demonstrate that tropical rainforests generate a substantial portion of their own rainfall through leaf transpiration. Research by Lovejoy and Nobre (2018) indicates that if cumulative Amazon deforestation reaches roughly **$20\%$ to $25\%$**—combined with global climate warming—the hydrological cycle could cross an irreversible tipping point, shifting large areas of closed-canopy rainforest into degraded, drier savanna-like ecosystems.
 
+* <img width="2398" height="1341" alt="Climate graph Biome visual " src="https://github.com/user-attachments/assets/d135f425-a77e-4653-b600-dc183b641e17" />
+
+
 ---
 
 ## 8. References
