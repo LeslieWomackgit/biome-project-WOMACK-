@@ -48,7 +48,8 @@ These warm, humid conditions accelerate metabolic rates and drive intense vertic
 
 ## 6. Energy Flow & Food Web
 
-![Tropical rainforest energy flow and food web showing producers, primary consumers, secondary consumers, tertiary predator, and decomposers](rainforest-food-web.png)
+<img width="2379" height="1480" alt="99" src="https://github.com/user-attachments/assets/b4c0caba-cb4d-4364-a3eb-fc04916ad70f" />
+
 
 ### Trophic Structure & Direction of Energy Transfer
 Energy enters the tropical rainforest ecosystem as solar radiation captured by photosynthetic producers and moves upward through trophic levels, with roughly **$10\%$ of chemical energy transferred** to each successive level and **$90\%$ lost** as metabolic heat, cellular respiration, and indigestible biomass:
