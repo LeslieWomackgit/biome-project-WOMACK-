@@ -12,6 +12,8 @@
 The **tropical rainforest biome** is located in the equatorial belt between the Tropic of Cancer ($23.5^\circ\text{ N}$) and the Tropic of Capricorn ($23.5^\circ\text{ S}$), spanning the Amazon Basin in South America, the Congo Basin in Central Africa, and the Indo-Malayan archipelago of Southeast Asia. Because this region receives direct, high-angle solar radiation year-round, temperatures remain consistently warm, averaging **$25^\circ\text{C}$ to $28^\circ\text{C}$ ($77^\circ\text{F}$ to $82^\circ\text{F}$)** with minimal seasonal temperature variation (typically less than $3^\circ\text{C}$–$5^\circ\text{C}$ between the warmest and coolest months). Annual precipitation exceeds **$2,000\text{ mm}$ ($80\text{ in}$)** and can reach over $3,000\text{ mm}$, driven by intense solar heating and convective rainfall along the Intertropical Convergence Zone (ITCZ). Rather than experiencing winter and summer, tropical rainforests alternate between wetter and slightly drier seasons.
 
 These warm, humid conditions accelerate metabolic rates and drive intense vertical stratification—from the dark forest floor (which receives under $2\%$ of incident sunlight) through the understory and dense main canopy to the sun-drenched emergent layer. High rainfall continuously leaches soluble minerals out of the soil, producing acidic, nutrient-poor oxisols and ultisols. Consequently, organisms have evolved specialized structural and physiological adaptations to capture scarce light, shed excess water, and rapidly recycle nutrients directly from decaying organic matter before they wash away.
+<img width="3450" height="2118" alt="Aerial_view_of_the_Amazon_Rainforest" src="https://github.com/user-attachments/assets/52db4be0-fc43-4160-ad7e-a2560c39b4ad" />
+
 
 ---
 
